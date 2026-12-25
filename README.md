@@ -4,13 +4,13 @@
 
 <br><br>
 
-<a href="https://github.com/Murtada-IQ/Hela-PS5-Arabic/releases"><img src="images/download.svg" alt="تحميل تحديث تعريب هيلا" width="300"></a>
+<a href="https://github.com/Murtada-IQ/Hela-PS5-Arabic/releases/latest"><img src="images/download.svg" alt="تحميل تحديث تعريب هيلا" width="300"></a>
 &nbsp;&nbsp;
 <a href="#التثبيت"><img src="images/install.svg" alt="طريقة تثبيت التعريب" width="300"></a>
 
 <br><br>
 
-**[الإصدارات](https://github.com/Murtada-IQ/Hela-PS5-Arabic/releases)** · **[التثبيت](#التثبيت)** · **[أرسل لي ملاحظتك](https://github.com/Murtada-IQ/Hela-PS5-Arabic/issues/new)**
+**[الإصدارات](https://github.com/Murtada-IQ/Hela-PS5-Arabic/releases/latest)** · **[التثبيت](#التثبيت)** · **[أرسل لي ملاحظتك](https://github.com/Murtada-IQ/Hela-PS5-Arabic/issues/new)**
 
 </div>
 
@@ -55,14 +55,16 @@
 
 ## التحميل
 
-### [⬇ تحميل التعريب من صفحة الإصدارات](https://github.com/Murtada-IQ/Hela-PS5-Arabic/releases)
-
-اختر ملف **PKG** الخاص بنسختك من قسم **Assets**.
+| النسخة | رابط التحميل | الحجم |
+| :--- | :--- | :--- |
+| **Original — الأصلية** | [تحميل PKG](https://github.com/Murtada-IQ/Hela-PS5-Arabic/releases/download/v1.0.0/Hela_PS5_Arabic_Murtada-IQ_v1.0.0_Original.pkg) | **251.22 MiB** |
+| **Backport — 4.xx Only** | [تحميل PKG](https://github.com/Murtada-IQ/Hela-PS5-Arabic/releases/download/v1.0.0/Hela_PS5_Arabic_Murtada-IQ_v1.0.0_Backport_4xx.pkg) | **180.62 MiB** |
+| **Pro Fix — 9.xx إلى 10.xx** | [تحميل PKG](https://github.com/Murtada-IQ/Hela-PS5-Arabic/releases/download/v1.0.0/Hela_PS5_Arabic_Murtada-IQ_v1.0.0_ProFix_9xx-10xx.pkg) | **180.93 MiB** |
 
 ## التثبيت
 
 1. ثبّت حزمة الأساس المطابقة **PPSA25907 — 02.001.002**، ثم أغلق اللعبة بالكامل.
-2. حمّل تحديث التعريب **PKG** المطابق لنسختك من **[صفحة الإصدارات](https://github.com/Murtada-IQ/Hela-PS5-Arabic/releases)**.
+2. حمّل تحديث التعريب **PKG** المطابق لنسختك من **[صفحة الإصدارات](https://github.com/Murtada-IQ/Hela-PS5-Arabic/releases/latest)**.
 3. ثبّت تحديث التعريب فوق اللعبة الأساسية بالطريقة المتوافقة مع جهازك.
 4. شغّل اللعبة واختر **العربية** من قائمة اللغات.
 
