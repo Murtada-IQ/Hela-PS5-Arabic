@@ -1,0 +1,8 @@
+*.pkg
+*.zip
+*.pak
+*.ucas
+*.utoc
+*.log
+.DS_Store
+Thumbs.db

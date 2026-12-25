@@ -1,0 +1,38 @@
+{
+  "game": "Hela",
+  "arabicTitle": "هيلا",
+  "titleId": "PPSA25907",
+  "baseVersion": "02.001.002",
+  "downloadStatus": "not-published",
+  "variants": [
+    {
+      "variant": "Original",
+      "packageVersion": "02.001.003",
+      "status": "console-tested",
+      "testDevice": "PS5 FAT",
+      "testFirmware": "13.42",
+      "bytes": 263420151,
+      "sha256": "0222C4296480CF8EFFBE7CCBB401BFEB78C32A498D398284CCA04A0DB779F060",
+      "plannedAssetName": "Hela_PS5_Arabic_PPSA25907_Original_02.001.003.pkg",
+      "downloadUrl": null
+    },
+    {
+      "variant": "Backport",
+      "packageVersion": null,
+      "status": "awaiting-author-test",
+      "bytes": null,
+      "sha256": null,
+      "plannedAssetName": null,
+      "downloadUrl": null
+    },
+    {
+      "variant": "Pro Fix",
+      "packageVersion": null,
+      "status": "awaiting-author-test",
+      "bytes": null,
+      "sha256": null,
+      "plannedAssetName": null,
+      "downloadUrl": null
+    }
+  ]
+}
